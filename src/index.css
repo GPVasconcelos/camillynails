@@ -42,19 +42,24 @@
 
     --radius: 0.75rem;
     
-    /* Custom gradients */
-    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
-    --gradient-hero: linear-gradient(135deg, hsl(330 100% 97%), hsl(340 100% 95%));
-    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(340 100% 98%));
+    /* Premium gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(330 81% 60%), hsl(320 85% 65%), hsl(310 90% 70%));
+    --gradient-hero: linear-gradient(135deg, hsl(330 100% 99%), hsl(340 100% 97%), hsl(350 100% 95%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(340 100% 99%), hsl(330 100% 98%));
+    --gradient-luxury: linear-gradient(135deg, hsl(330 81% 60%), hsl(45 100% 70%));
+    --gradient-glow: linear-gradient(135deg, hsl(330 81% 60% / 0.1), hsl(45 100% 70% / 0.1));
     
-    /* Shadows */
-    --shadow-soft: 0 4px 20px -2px hsl(var(--primary) / 0.1);
-    --shadow-glow: 0 8px 30px -8px hsl(var(--primary) / 0.3);
-    --shadow-elegant: 0 20px 40px -12px hsl(var(--primary) / 0.15);
+    /* Premium shadows */
+    --shadow-soft: 0 8px 32px -4px hsl(var(--primary) / 0.15);
+    --shadow-glow: 0 12px 40px -8px hsl(var(--primary) / 0.4);
+    --shadow-elegant: 0 25px 50px -12px hsl(var(--primary) / 0.25);
+    --shadow-luxury: 0 35px 60px -12px hsl(var(--primary) / 0.3);
+    --shadow-float: 0 10px 30px -5px hsl(var(--primary) / 0.2);
     
     /* Transitions */
-    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-    --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    --transition-luxury: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
 
     --sidebar-background: 0 0% 98%;
 
@@ -129,22 +134,111 @@
 
 @layer components {
   .glass-effect {
-    @apply backdrop-blur-md bg-white/80 border border-white/20;
+    @apply backdrop-blur-xl bg-white/90 border border-white/30 shadow-soft;
+  }
+  
+  .glass-dark {
+    @apply backdrop-blur-xl bg-black/20 border border-white/10;
   }
   
   .gradient-text {
-    @apply bg-gradient-to-r from-primary to-primary-glow bg-clip-text text-transparent;
+    @apply bg-gradient-to-r from-primary via-primary-glow to-primary bg-clip-text text-transparent;
+  }
+  
+  .gradient-luxury-text {
+    background: var(--gradient-luxury);
+    @apply bg-clip-text text-transparent;
   }
   
   .btn-primary {
-    @apply bg-gradient-to-r from-primary to-primary-glow text-primary-foreground px-6 py-3 rounded-xl font-medium transition-all duration-300 hover:shadow-lg hover:scale-105 active:scale-95;
+    @apply relative overflow-hidden bg-gradient-to-r from-primary to-primary-glow text-white px-8 py-4 rounded-2xl font-semibold transition-all duration-500 hover:shadow-luxury hover:scale-105 active:scale-95;
+  }
+  
+  .btn-primary::before {
+    content: '';
+    @apply absolute inset-0 bg-white/20 transform scale-x-0 transition-transform duration-500 origin-left;
+  }
+  
+  .btn-primary:hover::before {
+    @apply scale-x-100;
   }
   
   .btn-secondary {
-    @apply bg-white/10 backdrop-blur-sm text-primary border border-primary/20 px-6 py-3 rounded-xl font-medium transition-all duration-300 hover:bg-white/20 hover:border-primary/40;
+    @apply relative bg-white/80 backdrop-blur-sm text-primary border-2 border-primary/20 px-8 py-4 rounded-2xl font-semibold transition-all duration-500 hover:bg-white hover:border-primary/40 hover:shadow-glow hover:scale-105;
+  }
+  
+  .btn-luxury {
+    @apply relative overflow-hidden bg-gradient-to-r from-primary via-primary-glow to-yellow-400 text-white px-10 py-5 rounded-2xl font-bold text-lg transition-all duration-500 hover:shadow-luxury hover:scale-110 active:scale-95;
+  }
+  
+  .btn-luxury::after {
+    content: '';
+    @apply absolute inset-0 bg-gradient-to-r from-transparent via-white/30 to-transparent transform -skew-x-12 -translate-x-full transition-transform duration-700;
+  }
+  
+  .btn-luxury:hover::after {
+    @apply translate-x-full;
   }
   
   .card-elegant {
-    @apply bg-gradient-to-br from-white to-secondary/30 rounded-2xl p-6 border border-border/50 transition-all duration-300 hover:shadow-elegant hover:-translate-y-1;
+    @apply bg-gradient-card rounded-3xl p-8 border border-border/30 transition-all duration-500 hover:shadow-luxury hover:-translate-y-2 hover:scale-105;
+  }
+  
+  .card-premium {
+    @apply relative bg-gradient-card rounded-3xl p-8 border border-primary/20 shadow-elegant transition-all duration-500 hover:shadow-luxury hover:-translate-y-3 hover:scale-105;
+  }
+  
+  .card-premium::before {
+    content: '';
+    @apply absolute inset-0 bg-gradient-glow rounded-3xl opacity-0 transition-opacity duration-500;
+  }
+  
+  .card-premium:hover::before {
+    @apply opacity-100;
+  }
+  
+  .floating-element {
+    @apply animate-float;
+    animation-duration: 6s;
+  }
+  
+  .pulse-luxury {
+    @apply animate-pulse-glow;
+    animation-duration: 3s;
+  }
+  
+  .testimonial-card {
+    @apply relative bg-white/95 backdrop-blur-sm rounded-3xl p-8 border border-primary/10 shadow-elegant transition-all duration-500 hover:shadow-luxury hover:-translate-y-2;
+  }
+  
+  .testimonial-card::before {
+    content: '"';
+    @apply absolute -top-4 left-6 text-6xl text-primary/20 font-serif;
+  }
+  
+  .service-card {
+    @apply group relative bg-gradient-card rounded-3xl p-8 border border-primary/20 shadow-soft transition-all duration-500 hover:shadow-luxury hover:-translate-y-3 cursor-pointer overflow-hidden;
+  }
+  
+  .service-card::before {
+    content: '';
+    @apply absolute inset-0 bg-gradient-primary opacity-0 transition-opacity duration-500;
+  }
+  
+  .service-card:hover::before {
+    @apply opacity-5;
+  }
+  
+  .gallery-item {
+    @apply relative rounded-3xl overflow-hidden shadow-soft transition-all duration-500 hover:shadow-luxury hover:scale-105 cursor-pointer;
+  }
+  
+  .gallery-item::after {
+    content: '';
+    @apply absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 transition-opacity duration-300;
+  }
+  
+  .gallery-item:hover::after {
+    @apply opacity-100;
   }
 }
