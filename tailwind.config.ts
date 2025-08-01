@@ -67,6 +67,8 @@ export default {
 				'soft': 'var(--shadow-soft)',
 				'glow': 'var(--shadow-glow)',
 				'elegant': 'var(--shadow-elegant)',
+				'luxury': 'var(--shadow-luxury)',
+				'float': 'var(--shadow-float)',
 			},
 			transitionTimingFunction: {
 				'smooth': 'cubic-bezier(0.4, 0, 0.2, 1)',
