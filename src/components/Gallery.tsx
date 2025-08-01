@@ -1,58 +1,70 @@
 import React from 'react';
+import nailArt1 from '../assets/nail-art-1.jpg';
+import nailArt2 from '../assets/nail-art-2.jpg';
+import nailArt3 from '../assets/nail-art-3.jpg';
+import nailArt4 from '../assets/nail-art-4.jpg';
+import nailArt5 from '../assets/nail-art-5.jpg';
+import nailArt6 from '../assets/nail-art-6.jpg';
+import nailArt7 from '../assets/nail-art-7.jpg';
+import nailArt8 from '../assets/nail-art-8.jpg';
+
 const Gallery = () => {
-  const categories = [{
-    name: 'Todos',
-    active: true
-  }, {
-    name: 'Nail Art',
-    active: false
-  }, {
-    name: 'Minimalista',
-    active: false
-  }, {
-    name: 'Festa',
-    active: false
-  }, {
-    name: 'Casamento',
-    active: false
-  }];
-  const galleryItems = [{
-    src: "https://images.unsplash.com/photo-1604654894610-df63bc536371?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
-    title: "Nail Art Floral Premium",
-    category: "Arte Floral",
-    featured: true
-  }, {
-    src: "https://images.unsplash.com/photo-1607779097040-26e80aa78e66?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
-    title: "Design Geométrico Luxo",
-    category: "Geométrico"
-  }, {
-    src: "https://images.unsplash.com/photo-1519014816548-bf5fe059798b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
-    title: "Francesinha Moderna",
-    category: "Clássico"
-  }, {
-    src: "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
-    title: "Nail Art com Brilhos",
-    category: "Festa",
-    featured: true
-  }, {
-    src: "https://images.unsplash.com/photo-1583847973950-0d4a9fcd6f4a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
-    title: "Design Minimalista",
-    category: "Minimalista"
-  }, {
-    src: "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
-    title: "Arte Abstrata",
-    category: "Abstrato"
-  }, {
-    src: "https://images.unsplash.com/photo-1617634667039-8e4cb277ab46?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
-    title: "Degradê Premium",
-    category: "Degradê"
-  }, {
-    src: "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
-    title: "Design de Noiva",
-    category: "Casamento",
-    featured: true
-  }];
-  return <section className="py-24 bg-gradient-hero">
+  const categories = [
+    { name: 'Todos', active: true },
+    { name: 'Nail Art', active: false },
+    { name: 'Minimalista', active: false },
+    { name: 'Festa', active: false },
+    { name: 'Casamento', active: false }
+  ];
+
+  const galleryItems = [
+    {
+      src: nailArt1,
+      title: "Nail Art Floral Premium",
+      category: "Arte Floral",
+      featured: true
+    },
+    {
+      src: nailArt2,
+      title: "Design Geométrico Luxo",
+      category: "Geométrico"
+    },
+    {
+      src: nailArt8,
+      title: "Francesinha Moderna",
+      category: "Clássico"
+    },
+    {
+      src: nailArt3,
+      title: "Nail Art com Brilhos",
+      category: "Festa",
+      featured: true
+    },
+    {
+      src: nailArt4,
+      title: "Design Minimalista",
+      category: "Minimalista"
+    },
+    {
+      src: nailArt5,
+      title: "Arte Abstrata",
+      category: "Abstrato"
+    },
+    {
+      src: nailArt6,
+      title: "Degradê Premium",
+      category: "Degradê"
+    },
+    {
+      src: nailArt7,
+      title: "Design de Noiva",
+      category: "Casamento",
+      featured: true
+    }
+  ];
+
+  return (
+    <section className="py-24 bg-gradient-hero">
       <div className="max-w-7xl mx-auto px-4">
         <div className="text-center space-y-6 mb-20">
           <h2 className="text-5xl lg:text-6xl font-bold text-foreground">
@@ -67,16 +79,33 @@ const Gallery = () => {
 
         {/* Category Filter */}
         <div className="flex flex-wrap justify-center gap-4 mb-16">
-          {categories.map((category, index) => <button key={index} className={`px-8 py-3 rounded-full font-medium transition-all duration-300 ${category.active ? 'bg-gradient-primary text-white shadow-glow' : 'glass-effect text-muted-foreground hover:text-primary'}`}>
+          {categories.map((category, index) => (
+            <button
+              key={index}
+              className={`px-8 py-3 rounded-full font-medium transition-all duration-300 ${
+                category.active 
+                  ? 'bg-gradient-primary text-white shadow-glow' 
+                  : 'glass-effect text-muted-foreground hover:text-primary'
+              }`}
+            >
               {category.name}
-            </button>)}
+            </button>
+          ))}
         </div>
 
         {/* Gallery Grid */}
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mb-16">
-          {galleryItems.map((item, index) => <div key={index} className={`gallery-item group ${item.featured ? 'md:col-span-2 md:row-span-2' : ''}`}>
+          {galleryItems.map((item, index) => (
+            <div 
+              key={index} 
+              className={`gallery-item group ${item.featured ? 'md:col-span-2 md:row-span-2' : ''}`}
+            >
               <div className="aspect-square overflow-hidden">
-                <img src={item.src} alt={item.title} className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" />
+                <img 
+                  src={item.src}
+                  alt={item.title}
+                  className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
+                />
               </div>
               
               {/* Overlay */}
@@ -98,10 +127,13 @@ const Gallery = () => {
               </div>
               
               {/* Featured badge */}
-              {item.featured && <div className="absolute top-4 left-4 glass-effect px-3 py-1 rounded-full">
+              {item.featured && (
+                <div className="absolute top-4 left-4 glass-effect px-3 py-1 rounded-full">
                   <span className="text-xs font-semibold text-primary">✨ Destaque</span>
-                </div>}
-            </div>)}
+                </div>
+              )}
+            </div>
+          ))}
         </div>
 
         {/* Stats */}
@@ -126,9 +158,26 @@ const Gallery = () => {
 
         {/* Call to Action */}
         <div className="text-center">
-          
+          <div className="card-premium max-w-xl mx-auto">
+            <h3 className="text-2xl font-bold text-foreground mb-4">
+              Quer criar algo <span className="gradient-luxury-text">único</span>?
+            </h3>
+            <p className="text-muted-foreground mb-6">
+              Vamos juntas criar o design perfeito para você. Cada cliente é única, assim como sua nail art.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <button className="btn-luxury">
+                Criar Meu Design ✨
+              </button>
+              <button className="btn-secondary">
+                Ver Mais Trabalhos 🎨
+              </button>
+            </div>
+          </div>
         </div>
       </div>
-    </section>;
+    </section>
+  );
 };
+
 export default Gallery;
