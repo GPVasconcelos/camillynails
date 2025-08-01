@@ -1,4 +1,12 @@
 import React from 'react';
+import nailArt1 from '../assets/nail-art-1.jpg';
+import nailArt2 from '../assets/nail-art-2.jpg';
+import nailArt3 from '../assets/nail-art-3.jpg';
+import nailArt4 from '../assets/nail-art-4.jpg';
+import nailArt5 from '../assets/nail-art-5.jpg';
+import nailArt6 from '../assets/nail-art-6.jpg';
+import nailArt7 from '../assets/nail-art-7.jpg';
+import nailArt8 from '../assets/nail-art-8.jpg';
 
 const Gallery = () => {
   const categories = [
@@ -11,44 +19,44 @@ const Gallery = () => {
 
   const galleryItems = [
     {
-      src: "https://images.unsplash.com/photo-1604654894610-df63bc536371?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      src: nailArt1,
       title: "Nail Art Floral Premium",
       category: "Arte Floral",
       featured: true
     },
     {
-      src: "https://images.unsplash.com/photo-1607779097040-26e80aa78e66?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      src: nailArt2,
       title: "Design Geométrico Luxo",
       category: "Geométrico"
     },
     {
-      src: "https://images.unsplash.com/photo-1519014816548-bf5fe059798b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      src: nailArt8,
       title: "Francesinha Moderna",
       category: "Clássico"
     },
     {
-      src: "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      src: nailArt3,
       title: "Nail Art com Brilhos",
       category: "Festa",
       featured: true
     },
     {
-      src: "https://images.unsplash.com/photo-1583847973950-0d4a9fcd6f4a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      src: nailArt4,
       title: "Design Minimalista",
       category: "Minimalista"
     },
     {
-      src: "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      src: nailArt5,
       title: "Arte Abstrata",
       category: "Abstrato"
     },
     {
-      src: "https://images.unsplash.com/photo-1617634667039-8e4cb277ab46?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      src: nailArt6,
       title: "Degradê Premium",
       category: "Degradê"
     },
     {
-      src: "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      src: nailArt7,
       title: "Design de Noiva",
       category: "Casamento",
       featured: true
