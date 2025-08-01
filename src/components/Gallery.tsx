@@ -94,17 +94,19 @@ const Gallery = () => {
         </div>
 
         {/* Gallery Grid */}
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mb-16">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6 mb-16">
           {galleryItems.map((item, index) => (
             <div 
               key={index} 
-              className={`gallery-item group ${item.featured ? 'md:col-span-2 md:row-span-2' : ''}`}
+              className={`gallery-item group ${item.featured ? 'sm:col-span-2 lg:col-span-2 xl:col-span-2' : ''}`}
             >
               <div className="aspect-square overflow-hidden">
                 <img 
                   src={item.src}
-                  alt={item.title}
+                  alt={`${item.title} - ${item.category} por Camilly Nails`}
                   className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
+                  loading="lazy"
+                  decoding="async"
                 />
               </div>
               
@@ -137,22 +139,22 @@ const Gallery = () => {
         </div>
 
         {/* Stats */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-16">
-          <div className="card-elegant text-center">
-            <div className="text-3xl font-bold gradient-text mb-2">200+</div>
-            <div className="text-sm text-muted-foreground">Designs Criados</div>
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mb-16">
+          <div className="card-elegant text-center p-4 sm:p-6">
+            <div className="text-2xl sm:text-3xl font-bold gradient-text mb-2">200+</div>
+            <div className="text-xs sm:text-sm text-muted-foreground">Designs Criados</div>
           </div>
-          <div className="card-elegant text-center">
-            <div className="text-3xl font-bold gradient-text mb-2">50+</div>
-            <div className="text-sm text-muted-foreground">Técnicas Dominadas</div>
+          <div className="card-elegant text-center p-4 sm:p-6">
+            <div className="text-2xl sm:text-3xl font-bold gradient-text mb-2">50+</div>
+            <div className="text-xs sm:text-sm text-muted-foreground">Técnicas Dominadas</div>
           </div>
-          <div className="card-elegant text-center">
-            <div className="text-3xl font-bold gradient-text mb-2">98%</div>
-            <div className="text-sm text-muted-foreground">Satisfação</div>
+          <div className="card-elegant text-center p-4 sm:p-6">
+            <div className="text-2xl sm:text-3xl font-bold gradient-text mb-2">98%</div>
+            <div className="text-xs sm:text-sm text-muted-foreground">Satisfação</div>
           </div>
-          <div className="card-elegant text-center">
-            <div className="text-3xl font-bold gradient-text mb-2">24h</div>
-            <div className="text-sm text-muted-foreground">Tempo Resposta</div>
+          <div className="card-elegant text-center p-4 sm:p-6">
+            <div className="text-2xl sm:text-3xl font-bold gradient-text mb-2">24h</div>
+            <div className="text-xs sm:text-sm text-muted-foreground">Tempo Resposta</div>
           </div>
         </div>
 
@@ -162,14 +164,17 @@ const Gallery = () => {
             <h3 className="text-2xl font-bold text-foreground mb-4">
               Quer criar algo <span className="gradient-luxury-text">único</span>?
             </h3>
-            <p className="text-muted-foreground mb-6">
+            <p className="text-muted-foreground mb-6 text-sm sm:text-base">
               Vamos juntas criar o design perfeito para você. Cada cliente é única, assim como sua nail art.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <button className="btn-luxury">
+            <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
+              <button 
+                className="btn-luxury text-sm sm:text-base px-6 sm:px-10 py-3 sm:py-5"
+                onClick={() => window.open('https://wa.me/5511999999999?text=Olá! Quero criar um design único para minhas unhas!', '_blank')}
+              >
                 Criar Meu Design ✨
               </button>
-              <button className="btn-secondary">
+              <button className="btn-secondary text-sm sm:text-base px-6 sm:px-8 py-3 sm:py-4">
                 Ver Mais Trabalhos 🎨
               </button>
             </div>

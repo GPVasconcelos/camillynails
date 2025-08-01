@@ -1,0 +1,33 @@
+{
+  "name": "Camilly Nails - Arte em suas unhas",
+  "short_name": "Camilly Nails",
+  "description": "Especialista em nail art com mais de 5 anos de experiência. Designs únicos e personalizados.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fef7f7",
+  "theme_color": "#ec4899",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "16x16 32x32 48x48",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png", 
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["beauty", "lifestyle", "business"],
+  "lang": "pt-BR",
+  "dir": "ltr"
+}
