@@ -1,73 +1,37 @@
-# Welcome to your Lovable project
+# 💅 Camilly Ribas | Nail Designer
 
-## Project info
+Site profissional para a nail designer **Camilly Vitória**, desenvolvido para apresentar seus serviços, portfólio e facilitar o agendamento via WhatsApp.
 
-**URL**: https://lovable.dev/projects/3313936a-9ac1-45a4-b4e5-b53bd796b575
+## 🌸 Sobre o Projeto
 
-## How can I edit this code?
+Este projeto foi desenvolvido com foco na identidade visual da Camilly, transmitindo delicadeza, sofisticação e profissionalismo.
 
-There are several ways of editing your application.
+---
 
-**Use Lovable**
+## 🖥️ Tecnologias Utilizadas
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/3313936a-9ac1-45a4-b4e5-b53bd796b575) and start prompting.
+- [React 19 + Vite](https://vitejs.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Lucide React Icons](https://lucide.dev/)
+- [ShadCN/UI](https://ui.shadcn.com/)  
 
-Changes made via Lovable will be committed automatically to this repo.
+---
 
-**Use your preferred IDE**
+## ✨ Funcionalidades
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+- Página inicial com destaque para os serviços
+- Seção "Sobre mim" com valores e história
+- Galeria de artes (nail arts)
+- Cards de serviços com descrições e preços
+- Depoimentos de clientes
+- Informações de contato integradas ao WhatsApp
+- Layout 100% responsivo
+- SEO otimizado
+- Favicon e dados estruturados para buscadores
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+---
 
-Follow these steps:
+## 🔗 Colaboradores
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/3313936a-9ac1-45a4-b4e5-b53bd796b575) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+- Desenvolvido por **Guilherme Poit Vasconcelos** — [GitHub](https://github.com/GPVasconcelos)
