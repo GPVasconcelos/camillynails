@@ -101,7 +101,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="text-white font-semibold text-base">
-                    Seg-Sáb: 8h às 19h
+                    Seg-Sex: 13h às 19h
                   </p>
                   <p className="text-white/70 text-sm">Horários flexíveis</p>
                 </div>
@@ -118,7 +118,7 @@ const Contact = () => {
             <div className="space-y-4">
               <div className="flex justify-between items-center py-3 border-b border-white/20">
                 <span className="text-white font-medium text-base">Segunda - Sexta</span>
-                <span className="text-white/90 text-base">8h - 19h</span>
+                <span className="text-white/90 text-base">13h - 19h</span>
               </div>
               <div className="flex justify-between items-center py-3 border-b border-white/20">
                 <span className="text-white font-medium text-base">Sábado</span>
