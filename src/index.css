@@ -293,4 +293,5 @@
   .skeleton {
     @apply animate-pulse bg-muted rounded;
   }
+  
 }

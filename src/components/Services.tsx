@@ -3,43 +3,59 @@ import React from 'react';
 const Services = () => {
   const handleBooking = (serviceName: string) => {
     const message = `Olá! Gostaria de agendar o serviço: ${serviceName}`;
-    window.open(`https://wa.me/5511999999999?text=${encodeURIComponent(message)}`, '_blank');
+    window.open(`https://wa.me/5545988043342?text=${encodeURIComponent(message)}`, '_blank');
   };
 
   const services = [
-    {
-      icon: '🎨',
-      name: 'Nail Art Premium',
-      description: 'Designs exclusivos e personalizados que transformam suas unhas em verdadeiras obras de arte. Técnicas avançadas com materiais de luxo.',
-      price: 'A partir de R$ 120',
-      features: ['Design personalizado', 'Base fortalecedora', 'Materiais premium'],
-      color: 'from-primary to-primary-glow'
-    },
-    {
-      icon: '💅',
-      name: 'Manicure de Luxo',
-      description: 'Cuidado completo das unhas com produtos premium importados. Inclui hidratação profunda e tratamento fortalecedor.',
-      price: 'A partir de R$ 80',
-      features: ['Cutilagem profissional', 'Esmaltação', 'Hidratação profunda'],
-      color: 'from-pink-400 to-rose-500'
-    },
-    {
-      icon: '🦶',
-      name: 'Pedicure Premium',
-      description: 'Tratamento completo dos pés com esfoliação, hidratação profunda e nail art especializada. Experiência relaxante única.',
-      price: 'A partir de R$ 100',
-      features: ['Esfoliação', 'Massagem', 'Esmaltação premium'],
-      color: 'from-purple-400 to-pink-500'
-    },
-    {
-      icon: '💎',
-      name: 'Extensão de Unhas',
-      description: 'Alongamento profissional com gel ou fibra de vidro. Resultado natural e duradouro por até 4 semanas.',
-      price: 'Consulte valores',
-      features: ['Aplicação profissional', 'Design incluído', 'Selante premium'],
-      color: 'from-indigo-400 to-purple-500'
-    }
-  ];
+     {
+    icon: '💅',
+    name: 'Alongamento Molde F1',
+    description: 'Unhas longas, elegantes e resistentes com acabamento profissional. Ideal para quem busca beleza duradoura.',
+    price: 'R$ 87,90',
+    features: ['Formato personalizado', 'Durabilidade prolongada', 'Acabamento natural'],
+    color: 'from-rose-400 to-pink-500'
+  },
+  {
+    icon: '💖',
+    name: 'Esmaltação em Gel',
+    description: 'Brilho intenso e longa duração para suas unhas. Perfeita para quem ama estar com as unhas sempre impecáveis.',
+    price: 'R$ 59,97',
+    features: ['Esmalte em gel', 'Secagem em cabine', 'Duração de até 3 semanas'],
+    color: 'from-pink-400 to-fuchsia-500'
+  },
+  {
+    icon: '🛡️',
+    name: 'Blindagem em Gel',
+    description: 'Proteção e fortalecimento para unhas naturais com acabamento transparente e resistente.',
+    price: 'R$ 49,90',
+    features: ['Reforço com gel', 'Proteção contra quebras', 'Aspecto natural'],
+    color: 'from-purple-400 to-pink-500'
+  },
+  {
+    icon: '🌸',
+    name: 'Manicure Tradicional (mãos)',
+    description: 'Cuidados essenciais com um toque de carinho. Unhas limpas, cuticuladas e bem esmaltadas.',
+    price: 'R$ 25,00',
+    features: ['Cutilagem', 'Esmaltação simples', 'Hidratação leve'],
+    color: 'from-rose-300 to-pink-400'
+  },
+  {
+    icon: '🦶',
+    name: 'Pedicure Tradicional',
+    description: 'Pés bem cuidados com remoção de cutículas e esmaltação. Conforto e beleza para o seu dia.',
+    price: 'R$ 29,90',
+    features: ['Corte e lixamento', 'Cutilagem dos pés', 'Esmaltação'],
+    color: 'from-pink-300 to-rose-400'
+  },
+  {
+    icon: '🌟',
+    name: 'Pacote Mão + Pé',
+    description: 'Experiência completa de cuidado para mãos e pés com desconto especial e atenção total.',
+    price: 'R$ 55,00',
+    features: ['Manicure + Pedicure', 'Cutilagem e esmaltação', 'Economia no combo'],
+    color: 'from-pink-500 to-rose-600'
+  }
+];
 
   return (
     <section id="servicos" className="py-16 sm:py-20 lg:py-24 bg-background">
@@ -102,34 +118,7 @@ const Services = () => {
             </article>
           ))}
         </div>
-
-        {/* Call to Action */}
-        <div className="text-center mt-12 sm:mt-16 lg:mt-20">
-          <div className="card-premium max-w-2xl mx-auto">
-            <h3 className="text-2xl sm:text-3xl font-bold text-foreground mb-4">
-              Pronta para se <span className="gradient-luxury-text">surpreender</span>?
-            </h3>
-            <p className="text-base sm:text-lg text-muted-foreground mb-6 sm:mb-8">
-              Agende sua sessão e descubra por que mais de 500 clientes confiam na Camilly Nails.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
-              <button 
-                className="btn-luxury text-sm sm:text-base px-6 sm:px-10 py-3 sm:py-5"
-                onClick={() => handleBooking('Consulta Personalizada')}
-                aria-label="Agendar consulta personalizada"
-              >
-                Agendar Agora 🎨
-              </button>
-              <button 
-                className="btn-secondary text-sm sm:text-base px-6 sm:px-8 py-3 sm:py-4"
-                onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-                aria-label="Ver portfólio de trabalhos"
-              >
-                Ver Portfólio 📱
-              </button>
-            </div>
-          </div>
-        </div>
+        
       </div>
     </section>
   );

@@ -11,7 +11,7 @@ const Testimonials = () => {
     },
     {
       name: 'Mariana Costa',
-      text: 'Atendimento maravilhoso e ambiente super aconchegante. Já sou cliente fiel!',
+      text: 'Atendimento maravilhoso. Já sou cliente fiel!',
       rating: 5,
       service: 'Manicure'
     },
@@ -30,13 +30,13 @@ const Testimonials = () => {
   ];
 
   return (
-    <section className="py-16 bg-white">
+    <section id="depoimentos"  className="py-16 bg-white">
       <div className="max-w-6xl mx-auto px-4">
         <div className="text-center mb-12">
           <h3 className="text-3xl font-bold text-gray-800 mb-4">O que dizem minhas clientes</h3>
           <p className="text-gray-600 max-w-2xl mx-auto">
             A satisfação das minhas clientes é minha maior recompensa. 
-            Confira alguns depoimentos de quem já teve a experiência Bella Nails.
+            Confira alguns depoimentos de quem já teve a experiência Camilly Ribas Nails.
           </p>
         </div>
 
