@@ -1,6 +1,6 @@
 import React from 'react';
 import { Star, Award, Heart, Clock, Target } from 'lucide-react';
-import logo from '@/assets/camillyBio.png';
+import logo from '@/assets/camillybio.png';
 
 const About = () => {
   return (
